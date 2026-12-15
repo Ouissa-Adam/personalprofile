@@ -90,7 +90,7 @@ header {
 .section1 {
     position: relative;
     height: 480px;
-    background: linear-gradient(to right, rgba(255, 255, 255, 0.95) 30%, rgba(255, 255, 255, 0.2)), url('photos/photo-1507525428034-b723cf961d3e.avif') center/cover no-repeat;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.95) 30%, rgba(255, 255, 255, 0.2)), url('./photo-1507525428034-b723cf961d3e.avif') center/cover no-repeat;
     display: flex;
     align-items: center;
     padding: 0 8%;
